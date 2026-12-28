@@ -70,3 +70,5 @@ export interface RoomConflict {
   currentRevision: number;
   reason: "REVISION_CONFLICT" | "VALIDATION_ERROR";
 }
+
+export * from "./reducer.js";
